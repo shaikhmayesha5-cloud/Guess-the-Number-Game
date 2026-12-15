@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess the Number Game</title>
+</head>
+<body>
+    <h1>Guess the Number Game</h1>
+    <p>Guess a number between 1 and 10.</p>
+
+    <input type="number" id="guess">
+    <button onclick="checkGuess()">Check</button>
+
+    <p id="result"></p>
+
+    <script>
+        let number = Math.floor(Math.random() * 10) + 1;
+
+        function checkGuess() {
+            let guess = document.getElementById("guess").value;
+
+            if (guess == number) {
+                document.getElementById("result").innerHTML = "Correct! You won!";
+            } else {
+                document.getElementById("result").innerHTML = "Try again!";
+            }
+        }
+    </script>
+</body>
+</html>
